@@ -1,0 +1,23 @@
+lib = ddGetObj("pv_lib")
+unless(lib
+    lib = ddCreateLib("pv_lib" "/home/buet/pd_pv_casebook/cadence_gpdk90_cases/pv_lib")
+)
+ok = techBindTechFile(lib "gpdk090")
+printf("TECH_BIND=%L\n" ok)
+printf("TECH_NAME=%L\n" techGetTechFile(lib)~>libName)
+foreach(cell list("pmos1v" "nmos1v")
+    cv = dbOpenCellViewByType("gpdk090" cell "symbol" "" "r")
+    printf("SYM %s: %L\n" cell cv)
+    if(cv then
+        foreach(term cv~>terminals
+            printf("  TERM %s dir=%s pins=%L\n" term~>name term~>direction term~>pins~>fig~>bBox)
+        )
+        dbClose(cv)
+    )
+)
+foreach(pair list(list("basic" "ipin") list("basic" "opin") list("basic" "iopin"))
+    cv = dbOpenCellViewByType(car(pair) cadr(pair) "symbol" "" "r")
+    printf("PIN %s: bBox=%L\n" cadr(pair) cv~>bBox)
+    if(cv then dbClose(cv))
+)
+exit()

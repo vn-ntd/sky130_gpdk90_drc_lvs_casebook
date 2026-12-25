@@ -1,0 +1,11 @@
+
+***** Begin Label Report *****
+
+ Label in cell 'inv_lvs_fixed layout pv_lib':
+  info: Assign pin label "GND" at (0.0000, -0.1000) to layer `Metal1_p'.
+  info: Assign pin label "IN" at (-0.3400, 1.5000) to layer `Metal1_p'.
+  info: Assign pin label "OUT" at (0.8200, 1.5000) to layer `Metal1_p'.
+  info: Assign pin label "VDD" at (0.0000, 3.5000) to layer `Metal1_p'.
+
+***** End of Label Report *****
+

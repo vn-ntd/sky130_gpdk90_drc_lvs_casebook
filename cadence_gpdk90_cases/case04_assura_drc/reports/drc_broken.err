@@ -1,0 +1,44 @@
+================================================================================
+Rule No. 546 : METAL1.W.1: Metal1 width must be >= 0.12 um
+
+Real Error Count : 1; Flat Error Count : 1
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : inv_drc_broken layout pv_lib
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                  0.430        1.460       0.650        1.540
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X        0.430      1.460      0.650      1.540
+
+================================================================================
+Rule No. 564 : METAL1.SP.1.1: Metal1 to Metal1 spacing must be >= 0.12 um
+
+Real Error Count : 1; Flat Error Count : 1
+================================================================================
+
+--------------------------------------------------------------------------------
+Cell Name : inv_drc_broken layout pv_lib
+
+                   Cell Errors    Real Errors   Cell Placements     Environments
+                             1              1                 1                1
+--------------------------------------------------------------------------------
+Env.  Env. Placements            X1           Y1          X2           Y2
+
+  1        1                  0.180        1.262       0.250        1.738
+
+Shape               Environments Status & Error Marker 
+
+          1           X1         Y1         X2         Y2
+
+   1      X        0.180      1.262      0.250      1.738
+

@@ -1,0 +1,325 @@
+
+Magic 8.3 revision 683 - Compiled on Wed 09 Sep 2026 07:31:26 PM PDT.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Loading "build_and_extract.tcl" from command line.
+DRC style is now "drc(full)"
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 0.000,  0.000), ( 0.000,  0.000)
+lambda:     0.00 x 0.00    (  0.00,  0.00 ), (  0.00,  0.00 )
+internal:      0 x 0       (     0,  0    ), (     0,  0    )
+Cell sky130_fd_sc_hd__inv_1 read from path /home/dung/.volare/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )
+
+microns:   0.000 x 0.000   ( 1.380,  0.000), ( 1.380,  0.000)
+lambda:     0.00 x 0.00    ( 138.00,  0.00 ), ( 138.00,  0.00 )
+internal:      0 x 0       (   276,  0    ), (   276,  0    )
+Cell sky130_fd_sc_hd__nand2_1 read from path /home/dung/.volare/sky130A/libs.ref/sky130_fd_sc_hd/mag
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   2.760 x 0.480   ( 0.000, -0.240), ( 2.760,  0.240)  1.325     
+lambda:   276.00 x 48.00   (  0.00, -24.00), ( 276.00,  24.00)  13248.00  
+internal:    552 x 96      (     0, -48   ), (   552,  48   )  52992     
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   2.760 x 0.480   ( 0.000,  2.480), ( 2.760,  2.960)  1.325     
+lambda:   276.00 x 48.00   (  0.00,  248.00), ( 276.00,  296.00)  13248.00  
+internal:    552 x 96      (     0,  496  ), (   552,  592  )  52992     
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.300 x 0.200   ( 0.100, -0.100), ( 0.400,  0.100)  0.060     
+lambda:    30.00 x 20.00   ( 10.00, -10.00), ( 40.00,  10.00)  600.00    
+internal:     60 x 40      (    20, -20   ), (    80,  20   )  2400      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.300 x 0.200   ( 0.100,  2.600), ( 0.400,  2.800)  0.060     
+lambda:    30.00 x 20.00   ( 10.00,  260.00), ( 40.00,  280.00)  600.00    
+internal:     60 x 40      (    20,  520  ), (    80,  560  )  2400      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.170 x 0.170   ( 0.360,  1.105), ( 0.530,  1.275)  0.029     
+lambda:    17.00 x 17.00   ( 36.00,  110.50), ( 53.00,  127.50)  289.00    
+internal:     34 x 34      (    72,  221  ), (   106,  255  )  1156      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.390 x 0.360   ( 0.250,  1.010), ( 0.640,  1.370)  0.140     
+lambda:    39.00 x 36.00   ( 25.00,  101.00), ( 64.00,  137.00)  1404.00   
+internal:     78 x 72      (    50,  202  ), (   128,  274  )  5616      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.170 x 0.170   ( 0.820,  1.105), ( 0.990,  1.275)  0.029     
+lambda:    17.00 x 17.00   ( 82.00,  110.50), ( 99.00,  127.50)  289.00    
+internal:     34 x 34      (   164,  221  ), (   198,  255  )  1156      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.390 x 0.360   ( 0.790,  1.010), ( 1.180,  1.370)  0.140     
+lambda:    39.00 x 36.00   ( 79.00,  101.00), ( 118.00,  137.00)  1404.00   
+internal:     78 x 72      (   158,  202  ), (   236,  274  )  5616      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.260 x 0.260   ( 0.790,  1.060), ( 1.050,  1.320)  0.068     
+lambda:    26.00 x 26.00   ( 79.00,  106.00), ( 105.00,  132.00)  676.00    
+internal:     52 x 52      (   158,  212  ), (   210,  264  )  2704      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.460 x 1.140   ( 0.720,  0.960), ( 1.180,  2.100)  0.524     
+lambda:    46.00 x 114.00  ( 72.00,  96.00), ( 118.00,  210.00)  5244.00   
+internal:     92 x 228     (   144,  192  ), (   236,  420  )  20976     
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   2.000 x 0.450   ( 0.720,  1.650), ( 2.720,  2.100)  0.900     
+lambda:   200.00 x 45.00   ( 72.00,  165.00), ( 272.00,  210.00)  9000.00   
+internal:    400 x 90      (   144,  330  ), (   544,  420  )  36000     
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.390 x 1.140   ( 2.330,  0.960), ( 2.720,  2.100)  0.445     
+lambda:    39.00 x 114.00  ( 233.00,  96.00), ( 272.00,  210.00)  4446.00   
+internal:     78 x 228     (   466,  192  ), (   544,  420  )  17784     
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.260 x 0.260   ( 2.395,  1.060), ( 2.655,  1.320)  0.068     
+lambda:    26.00 x 26.00   ( 239.50,  106.00), ( 265.50,  132.00)  676.00    
+internal:     52 x 52      (   479,  212  ), (   531,  264  )  2704      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.390 x 0.360   ( 2.330,  1.010), ( 2.720,  1.370)  0.140     
+lambda:    39.00 x 36.00   ( 233.00,  101.00), ( 272.00,  137.00)  1404.00   
+internal:     78 x 72      (   466,  202  ), (   544,  274  )  5616      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.170 x 0.170   ( 2.440,  1.105), ( 2.610,  1.275)  0.029     
+lambda:    17.00 x 17.00   ( 244.00,  110.50), ( 261.00,  127.50)  289.00    
+internal:     34 x 34      (   488,  221  ), (   522,  255  )  1156      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.170 x 0.170   ( 1.520,  1.105), ( 1.690,  1.275)  0.029     
+lambda:    17.00 x 17.00   ( 152.00,  110.50), ( 169.00,  127.50)  289.00    
+internal:     34 x 34      (   304,  221  ), (   338,  255  )  1156      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.390 x 0.360   ( 1.410,  1.010), ( 1.800,  1.370)  0.140     
+lambda:    39.00 x 36.00   ( 141.00,  101.00), ( 180.00,  137.00)  1404.00   
+internal:     78 x 72      (   282,  202  ), (   360,  274  )  5616      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.170 x 0.170   ( 1.980,  0.765), ( 2.150,  0.935)  0.029     
+lambda:    17.00 x 17.00   ( 198.00,  76.50), ( 215.00,  93.50)  289.00    
+internal:     34 x 34      (   396,  153  ), (   430,  187  )  1156      
+Root cell box:
+           width x height  (   llx,  lly  ), (   urx,  ury  )  area (units^2)
+
+microns:   0.240 x 0.380   ( 1.950,  0.620), ( 2.190,  1.000)  0.091     
+lambda:    24.00 x 38.00   ( 195.00,  62.00), ( 219.00,  100.00)  912.00    
+internal:     48 x 76      (   390,  124  ), (   438,  200  )  3648      
+   Copying output for cell sky130_fd_sc_hd__nand2_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Copying output for cell sky130_fd_sc_hd__inv_1 from $PDKPATH/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds
+   Generating output for cell asym_logic_broken
+Extracting sky130_fd_sc_hd__nand2_1 into sky130_fd_sc_hd__nand2_1.ext:
+Processing sky130_fd_sc_hd__nand2_1
+Extracting sky130_fd_sc_hd__inv_1 into sky130_fd_sc_hd__inv_1.ext:
+Processing sky130_fd_sc_hd__inv_1
+Extracting asym_logic_broken into asym_logic_broken.ext:
+Processing asym_logic_broken
+exttospice finished.
+Netgen 1.5.323 compiled on Wed 09 Sep 2026 07:32:09 PM PDT
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8_hvt
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8_hvt
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__res_generic_po
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_nfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__diode_pw2nd_05v5
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__special_pfet_01v8_hvt
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_sc_hd__nand2_2
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_sc_hd__nor2_2
+Creating placeholder cell definition.
+
+Reading setup file /home/dung/.volare/sky130A/libs.tech/netgen/sky130A_setup.tcl
+
+Model sky130_fd_pr__res_generic_po pin 1 == 2
+No property value found for device sky130_fd_pr__res_generic_po
+No property mult found for device sky130_fd_pr__res_generic_po
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nf found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property as found for device sky130_fd_pr__nfet_01v8
+No property ad found for device sky130_fd_pr__nfet_01v8
+No property ps found for device sky130_fd_pr__nfet_01v8
+No property pd found for device sky130_fd_pr__nfet_01v8
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nf found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__pfet_01v8_hvt pin 1 == 3
+No property mult found for device sky130_fd_pr__pfet_01v8_hvt
+No property sa found for device sky130_fd_pr__pfet_01v8_hvt
+No property sb found for device sky130_fd_pr__pfet_01v8_hvt
+No property sd found for device sky130_fd_pr__pfet_01v8_hvt
+No property nf found for device sky130_fd_pr__pfet_01v8_hvt
+No property nrd found for device sky130_fd_pr__pfet_01v8_hvt
+No property nrs found for device sky130_fd_pr__pfet_01v8_hvt
+No property area found for device sky130_fd_pr__pfet_01v8_hvt
+No property perim found for device sky130_fd_pr__pfet_01v8_hvt
+No property topography found for device sky130_fd_pr__pfet_01v8_hvt
+Model sky130_fd_pr__pfet_01v8_hvt pin 1 == 3
+No property as found for device sky130_fd_pr__pfet_01v8_hvt
+No property ad found for device sky130_fd_pr__pfet_01v8_hvt
+No property ps found for device sky130_fd_pr__pfet_01v8_hvt
+No property pd found for device sky130_fd_pr__pfet_01v8_hvt
+No property mult found for device sky130_fd_pr__pfet_01v8_hvt
+No property sa found for device sky130_fd_pr__pfet_01v8_hvt
+No property sb found for device sky130_fd_pr__pfet_01v8_hvt
+No property sd found for device sky130_fd_pr__pfet_01v8_hvt
+No property nf found for device sky130_fd_pr__pfet_01v8_hvt
+No property nrd found for device sky130_fd_pr__pfet_01v8_hvt
+No property nrs found for device sky130_fd_pr__pfet_01v8_hvt
+No property area found for device sky130_fd_pr__pfet_01v8_hvt
+No property perim found for device sky130_fd_pr__pfet_01v8_hvt
+No property topography found for device sky130_fd_pr__pfet_01v8_hvt
+Model sky130_fd_pr__special_nfet_01v8 pin 1 == 3
+No property as found for device sky130_fd_pr__special_nfet_01v8
+No property ad found for device sky130_fd_pr__special_nfet_01v8
+No property ps found for device sky130_fd_pr__special_nfet_01v8
+No property pd found for device sky130_fd_pr__special_nfet_01v8
+No property mult found for device sky130_fd_pr__special_nfet_01v8
+No property sa found for device sky130_fd_pr__special_nfet_01v8
+No property sb found for device sky130_fd_pr__special_nfet_01v8
+No property sd found for device sky130_fd_pr__special_nfet_01v8
+No property nf found for device sky130_fd_pr__special_nfet_01v8
+No property nrd found for device sky130_fd_pr__special_nfet_01v8
+No property nrs found for device sky130_fd_pr__special_nfet_01v8
+No property area found for device sky130_fd_pr__special_nfet_01v8
+No property perim found for device sky130_fd_pr__special_nfet_01v8
+No property topography found for device sky130_fd_pr__special_nfet_01v8
+Model sky130_fd_pr__special_pfet_01v8_hvt pin 1 == 3
+No property as found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property ad found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property ps found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property pd found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property mult found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property sa found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property sb found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property sd found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property nf found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property nrd found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property nrs found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property area found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property perim found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property topography found for device sky130_fd_pr__special_pfet_01v8_hvt
+No property value found for device sky130_fd_pr__diode_pw2nd_05v5
+No property mult found for device sky130_fd_pr__diode_pw2nd_05v5
+Comparison output logged to file lvs_broken.rpt
+Logging to file "lvs_broken.rpt" enabled
+Circuit sky130_fd_pr__pfet_01v8_hvt contains no devices.
+Circuit sky130_fd_pr__nfet_01v8 contains no devices.
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__nand2_1'
+Circuit sky130_fd_sc_hd__nand2_1 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 8 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__nand2_1'
+Circuit sky130_fd_sc_hd__nand2_1 contains 4 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   2
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+Circuit contains 8 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 8 nets,    Circuit 2 contains 8 nets.
+
+
+Contents of circuit 1:  Circuit: 'sky130_fd_sc_hd__inv_1'
+Circuit sky130_fd_sc_hd__inv_1 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'sky130_fd_sc_hd__inv_1'
+Circuit sky130_fd_sc_hd__inv_1 contains 2 device instances.
+  Class: sky130_fd_pr__pfet_01v8_hvt instances:   1
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'asym_logic_broken'
+Circuit asym_logic_broken contains 2 device instances.
+  Class: sky130_fd_sc_hd__inv_1 instances:   1
+  Class: sky130_fd_sc_hd__nand2_1 instances:   1
+Circuit contains 8 nets.
+Contents of circuit 2:  Circuit: 'asym_logic'
+Circuit asym_logic contains 2 device instances.
+  Class: sky130_fd_sc_hd__inv_1 instances:   1
+  Class: sky130_fd_sc_hd__nand2_1 instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 8 nets,    Circuit 2 contains 6 nets. *** MISMATCH ***
+
+
+Final result: 
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+Logging to file "lvs_broken.rpt" disabled
+LVS Done.

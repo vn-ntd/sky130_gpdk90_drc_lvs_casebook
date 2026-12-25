@@ -1,0 +1,8 @@
+avSimName = "auLvs"
+avDisableWildcardPG = nil
+avLibName  = "pv_lib"
+avCellName = "inv_lvs"
+avViewName = "schematic"
+avViewList = "auLvs schematic symbol"
+avStopList = "auLvs"
+avVldbFile = "/home/buet/pd_pv_casebook/cadence_gpdk90_cases/case05_assura_lvs/work/inv_lvs_sch.sdb"

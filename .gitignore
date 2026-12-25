@@ -1,0 +1,25 @@
+# Python / test / temp caches
+__pycache__/
+*.py[cod]
+*\.class
+.pytest_cache/
+.coverage
+htmlcov/
+*.tmp
+
+# EDA / simulation / PD artifacts
+runs/
+macros/
+**/work/
+*.cdslck
+*.cdslck.*
+.cadence/
+simv
+*.vvp
+*.vcd
+.DS_Store
+*.ext
+*.sim
+*.nodes
+*.al
+*.del

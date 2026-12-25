@@ -1,0 +1,83 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1798197945
+<< checkpaint >>
+rect -3970 -3980 4706 4524
+<< viali >>
+rect 579 357 613 391
+rect 164 221 198 255
+rect 256 221 290 255
+rect 397 221 431 255
+<< metal1 >>
+rect 0 496 736 592
+rect 557 400 635 410
+rect 140 300 212 362
+rect 557 348 570 400
+rect 622 348 635 400
+rect 557 338 635 348
+rect 244 264 316 274
+rect 140 255 212 264
+rect 140 221 164 255
+rect 198 221 212 255
+rect 140 202 212 221
+rect 244 212 247 264
+rect 299 212 316 264
+rect 244 202 316 212
+rect 375 264 453 274
+rect 375 212 388 264
+rect 440 212 453 264
+rect 375 202 453 212
+rect 0 -48 736 48
+<< via1 >>
+rect 570 391 622 400
+rect 570 357 579 391
+rect 579 357 613 391
+rect 613 357 622 391
+rect 570 348 622 357
+rect 247 255 299 264
+rect 247 221 256 255
+rect 256 221 290 255
+rect 290 221 299 255
+rect 247 212 299 221
+rect 388 255 440 264
+rect 388 221 397 255
+rect 397 221 431 255
+rect 431 221 440 255
+rect 388 212 440 221
+<< metal2 >>
+rect 550 400 642 420
+rect 550 348 570 400
+rect 622 348 642 400
+rect 550 328 642 348
+rect 230 264 458 284
+rect 230 212 247 264
+rect 299 212 388 264
+rect 440 212 458 264
+rect 230 192 458 212
+use sky130_fd_sc_hd__buf_1  sky130_fd_sc_hd__buf_1_0 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1723858470
+transform 1 0 368 0 1 0
+box -38 -48 314 592
+use sky130_fd_sc_hd__inv_1  sky130_fd_sc_hd__inv_1_0 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1723858470
+transform 1 0 92 0 1 0
+box -38 -48 314 592
+use sky130_fd_sc_hd__tapvpwrvgnd_1  sky130_fd_sc_hd__tapvpwrvgnd_1_0 $PDKPATH/libs.ref/sky130_fd_sc_hd/mag
+timestamp 1723858470
+transform 1 0 0 0 1 0
+box -38 -48 130 592
+use sky130_fd_sc_hd__tapvpwrvgnd_1  sky130_fd_sc_hd__tapvpwrvgnd_1_1
+timestamp 1723858470
+transform 1 0 644 0 1 0
+box -38 -48 130 592
+<< labels >>
+rlabel metal1 20 -20 80 20 5 VGND
+port 1 s
+rlabel metal1 20 520 80 560 5 VPWR
+port 2 s
+rlabel metal1 150 210 210 256 5 A
+port 3 s
+rlabel metal1 557 338 570 410 5 X
+port 4 s
+<< end >>

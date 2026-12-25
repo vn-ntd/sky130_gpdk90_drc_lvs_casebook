@@ -1,0 +1,6 @@
+Schematic                   | Layout                           | Status
+-------------------------------------------------------------------------------
+inv_lvs schematic pv_lib    | inv_lvs_broken layout pv_lib     | errors      *
+
+Mismatch between Schematic and Layout
+   1 cell with errors

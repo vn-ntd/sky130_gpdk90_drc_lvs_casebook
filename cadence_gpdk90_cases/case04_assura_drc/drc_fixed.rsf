@@ -1,0 +1,18 @@
+avParameters(
+  ?inputLayout ( "df2" "pv_lib" )
+  ?cellName "inv_drc_fixed"
+  ?viewName "layout"
+  ?runName "drc_fixed"
+  ?workingDirectory "/home/buet/pd_pv_casebook/cadence_gpdk90_cases/case04_assura_drc/work"
+  ?technology "gpdk090"
+  ?techLib "/home/buet/pd_pv_casebook/cadence_gpdk90_cases/assura_tech.lib"
+  ?rulesFile "/home/buet/cadence/gpdk090_v4.6/assura/drc.rul"
+  ?avrpt t
+  ?dbuPerUU 2000.0
+  ?flagNon45 t
+  ?flagOffGrid (0.005 1.0)
+  ?joinPins top
+  ?overwrite t
+  ?textPriOnly nil
+  ?userUnits "micron"
+)

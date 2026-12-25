@@ -1,0 +1,6 @@
+* Golden Sky130A schematic SPICE netlist: Y = ~((~A) & B)
+* Requires sky130_fd_sc_hd.spice to be loaded first in netgen
+.subckt asym_logic A B VPWR VGND Y
+X_INV A VGND VGND VPWR VPWR n_abar sky130_fd_sc_hd__inv_1
+X_NAND n_abar B VGND VGND VPWR VPWR Y sky130_fd_sc_hd__nand2_1
+.ends
